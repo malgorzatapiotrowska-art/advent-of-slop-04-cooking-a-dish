@@ -1,29 +1,21 @@
-# My Advent of AI Slop entry
+# Pierogi Workshop
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+Day 4 of [Advent of AI Slop](https://advent-of-slop.quesma.com/day/4/): **Cooking a dish**.
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+Make your own pieróg: pick a filling (ruskie, sauerkraut & mushroom, meat, blueberry, or a whole Advent calendar of
+chocolate), a dough colour, and a pleat. Then boil it or fry it, pile on sour cream, fried onions and bacon bits, and
+serve it to Babcia, who rates it out of five stars.
 
-## Publishing
+Live: https://malgorzatapiotrowska-art.github.io/advent-of-slop-04-cooking-a-dish/
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+## Sources
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+None. Everything on the page, the pierogi included, is drawn in code as SVG.
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+## How it was made
 
-## More
-
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
-
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+Built by Claude Opus 5.5 (Anthropic) working as an agent in the Claude app, from a one-paragraph brief. Vite and
+TypeScript with no other libraries. The token count wasn't recorded for this session.
 
 ```sh
 pnpm install
